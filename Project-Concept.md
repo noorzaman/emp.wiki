@@ -7,6 +7,8 @@
   * With people in different branches
   * With people of higher and lower rank
 
+***
+
 
 ### Meeting Planning is Poor
 
@@ -20,6 +22,7 @@
   * If we ignore one person in SF, then: 
     * Slot on Monday week 10am will work!
 
+***
 
 ### Meeting Planning is Poor
 
@@ -29,6 +32,7 @@
   * Nothing available in SF at that time – theycan book their own office 
 * Success!
 
+***
 
 ### Mary....
 
@@ -38,6 +42,7 @@
 * Forget it
 * Cancel the meeting
 
+***
 
 ### Booking Preferences
 
@@ -51,6 +56,7 @@
   * I always book conference room round the corner since it has fewer distractions and comfortable chairs
   * Boss always books conference room next to his desk with one good chair and one back-breaker
 
+***
 
 ### Platforms
 
@@ -64,6 +70,8 @@
   * Web-based
   * Mobile
 
+***
+
 ### Known Players in Space
 * TEEM (Meet spelled backward) 
   * View which rooms are available
@@ -75,6 +83,7 @@
   * Google, outlook & Firefox plugins
   * Works with mobile apps
 
+***
 
 ### Other Project Angles: Visiting Site
 
@@ -84,6 +93,8 @@
 * How do you get to room 201.3F?
 * Is 201.3E close to 201.3F or is 202.3F?
 
+***
+
 ### Other Project Angles: Can IoT help?
 * Variety of opportunities for new technology to help solve the problem
   * Beacons, sensors, cameras
@@ -92,6 +103,7 @@
 * How can you find people on site?
 * Can you book the closest room?
 
+***
 
 ### Other Project Angles: Bots & NLP
 * Currently our interfaces are keyboard driven but that ideal?
@@ -100,6 +112,7 @@
   * Trend #3 Expect superior service from chatbots
   * Trend #4 Conversational interfaces will replace point-and-click [analysis]
 
+***
 
 ### Challenges
 
@@ -111,6 +124,7 @@
 * Integration with standard platforms?
 * Application/Browser/Mobile options
 
+***
 
 ### Opportunity
 
@@ -120,6 +134,7 @@
 * Become familiar with standard email API
 * Gain experience with UX/UI mobile
 
+***
 
 ### Project Partner
 
