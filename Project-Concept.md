@@ -63,3 +63,66 @@
   * Application-based
   * Web-based
   * Mobile
+
+### Known Players in Space
+* TEEM (Meet spelled backward) 
+  * View which rooms are available
+  * End double booking of rooms
+  * Get real-time analytics
+  * Deploys in minutes and scales as needed 
+* Robin (Robinpowered.com)
+  * “An easy way to coordinate the people, spaces, and things in your office”
+  * Google, outlook & Firefox plugins
+  * Works with mobile apps
+
+
+### Other Project Angles: Visiting Site
+
+* How can you improve the meeting experience if you are visiting a remote site for the first time?
+* Can you book a room or place to sit?
+* Where are the available rooms?
+* How do you get to room 201.3F?
+* Is 201.3E close to 201.3F or is 202.3F?
+
+### Other Project Angles: Can IoT help?
+* Variety of opportunities for new technology to help solve the problem
+  * Beacons, sensors, cameras
+* Is a booked room really in use?
+* Is the booked room the right size?
+* How can you find people on site?
+* Can you book the closest room?
+
+
+### Other Project Angles: Bots & NLP
+* Currently our interfaces are keyboard driven but that ideal?
+* Top 4 AI Trends in 2018
+  * https://www.itproportal.com/features/top-4-ai-trends-to-watch-for-in-2018/
+  * Trend #3 Expect superior service from chatbots
+  * Trend #4 Conversational interfaces will replace point-and-click [analysis]
+
+
+### Challenges
+
+* Working through UX design problem to minimize the effort and maximize speed
+* Solve these problems
+  * Can it learn preferences?
+  * Or will you require a configuration? Of what? By whom? 
+  * How can you perform a multivariate optimization?
+* Integration with standard platforms?
+* Application/Browser/Mobile options
+
+
+### Opportunity
+
+* Positively impact a process used by 10s of millions of people each day
+* Save 5+ minutes per meeting scheduled
+* You can make the US more efficient
+* Become familiar with standard email API
+* Gain experience with UX/UI mobile
+
+
+### Project Partner
+
+* Angelo Morello @Pfizer
+* Works with IT to bring identify and bring in new technologies
+* Worked with Capstone team last year
