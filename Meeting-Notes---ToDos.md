@@ -1,4 +1,7 @@
 
+![ToDo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtt3KOEQxY9av4bW8WewEAaAcZjduzIBZs0TKAF_G4HYWAc7AR)
+
+
 ### Wednesday Feb. 7, 2005 [5-6 pm EST]
 
 Hi, here are the notes from our meeting. We can each pick one thing from the list below:
