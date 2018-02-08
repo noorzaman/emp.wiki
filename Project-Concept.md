@@ -1,3 +1,6 @@
+![Minutes](https://s3.amazonaws.com/lowres.cartoonstock.com/business-commerce-busy_schedule-hectic_schedule-daily_planner-planner-diary-aban2259_low.jpg)
+
+
 ### Corporate America loves to meet
 
 * We hold meetings:
