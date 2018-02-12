@@ -2,7 +2,7 @@
 ![ToDo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtt3KOEQxY9av4bW8WewEAaAcZjduzIBZs0TKAF_G4HYWAc7AR)
 
 
-### Wednesday Feb. 7, 2005 [5-6 pm EST]
+### Wednesday Feb. 7, 2018 [5-6 pm EST]
 
 Hi, here are the notes from our meeting. We can each pick one thing from the list below:
 
@@ -22,3 +22,34 @@ Hi, here are the notes from our meeting. We can each pick one thing from the lis
 
 ***
 
+### Tuesday Feb. 8, 2018 [5-6 pm EST]
+
+* Logistics
+  * get in touch with customer (Angelo Morello @Pfizer) - propose and agree on requirements, and constraints
+  * choose tools - make sure to include one web framework
+  * set up local environment
+  * set up github and invite Nico (done - https://github.com/noorzaman/emp)
+  * set up slack or other chat application (done - https://meeting-planner.slack.com)
+  * set up task management tool - e.g. trello, asana
+
+
+* Milestone 1 Deliverables (March 1st):
+  * list of specs and constraints approved by customer
+  * proposed schedule - when will we deliver what - define the project milestones
+  * list of technologies we will be using - languages, tools, frameworks, libraries
+  * list of potential risks and how to address them - e.g. scope creep, integration issues
+  * list of journals we could potentially publish this to
+
+
+* Recurring weekly meeting with Nico at 5pm Tuesday EST. - https://cengage.zoom.us/j/7434790336
+
+* Our emails:
+  * tejera.nicolas@gmail.com
+  * nurul.zaman@gmail.com
+  * hriggs@g.harvard.edu
+  * jhuang688@gmail.com
+  * sdmogensen@gmail.com
+  * br00ksrom@gmail.com
+  * Ashish - not sure about yours :)
+
+***
