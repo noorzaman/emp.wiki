@@ -1,4 +1,3 @@
-## Problem Statement
 
 There are several excellent meeting planning tools that businesses use and that have evolved over the years to provide comprehensive meeting planning. However, it still requires effort from the meeting planner to check everyone’s schedule, figure out the availability and proximity to a preferred meeting location, and balancing the meeting schedule against required and optional attendees. There are online meetings and then there are on premise meetings. The goal is to provide a planner that automates some of these tasks with an easy to use interface.
 
