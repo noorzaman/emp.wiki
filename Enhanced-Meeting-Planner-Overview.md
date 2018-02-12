@@ -15,9 +15,10 @@ There are several challenges to solve but the overriding one is to help schedule
 
 * Location Booking: 
   * If a location is specified and available for the time period, book it – otherwise
-  * Suggest a list of preferred locations that have been used by the planner or
-  * Suggest a list of preferred locations used by the required attendees
-  * Check the attendees against the 
+  * Suggest a list of preferred locations that have been used by the planner before
+  * Suggest a list of preferred locations used by the required attendees 
+  * Check the required attendees against the proximity and flag for distances
+ 
 
 ### Part 2 - Other Requirements:
 * If the meeting locations are exposing online mapping capabilities, can you guide me.
