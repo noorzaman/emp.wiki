@@ -3,8 +3,13 @@
 
 Address: https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/
 
-Set alias: addr=https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/
-Check alias: echo $addr
+For testing on your machine:<br>
+
+- set alias as follows:<br>
+addr=https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/
+
+- then check that the alias has been set<br>
+echo $addr
 
 ## Simple Curl  Based Tests
 
