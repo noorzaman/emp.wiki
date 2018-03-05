@@ -5,18 +5,28 @@ Address: https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.co
 
 For testing on your machine:<br>
 
-- set alias as follows:<br>
+- set alias so that you don't have to type in again and again:<br>
 addr=https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/
 
-- then check that the alias has been set<br>
+- check that the alias has been set<br>
 echo $addr
 
 ## Simple Curl  Based Tests
 
+In these simple tests, we will:
+
+* create an index (think of a db table) called food and
+* add several restaurants with different ethnicities
+* each entry can be given an id or elastic search will automatically do it for us
+
+
 <pre>
 curl -X DELETE "$addr/food"
 curl -X PUT "$addr/food"
-curl -X POST "$addr/food/mediteranean" -H'Content-Type: application/json' -d '{"hummus":"yes", "gyro":"yes"}'
+curl -X GET "$addr/food"?pretty
+
+curl -X POST "$addr/food/id1" -H'Content-Type: application/json' -d '{"restaurant":"indian", "flavor":"spicy"}'
+
 curl -X GET "$addr/food/_search?q=*&pretty"
 </pre>
 
