@@ -46,7 +46,7 @@ curl -X POST "$addr/places/casual" -H'Content-Type: application/json' -d '
     "capacity":"unlimited",
     "description":"Starbucks coffee at Harvard square",
     "create_date":"20180304",
-    "update_date":"20180304",
+    "update_date":"20180304"
   },
   "location": {
     "office_space":"false",
