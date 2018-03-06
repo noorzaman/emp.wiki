@@ -1,7 +1,8 @@
 
 # Elastic Search Instance
 
-Address: https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/
+An elastic search instance has been added at:<br>
+https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/
 
 For testing on your machine:<br>
 
@@ -30,7 +31,7 @@ curl -X POST "$addr/food/id1" -H'Content-Type: application/json' -d '{"restauran
 curl -X GET "$addr/food/_search?q=*&pretty"
 </pre>
 
-## Sample Meeting Spaces
+## Inserting Sample Meeting Spaces
 
 
 #### Casual Meeting Space
@@ -112,3 +113,13 @@ curl -X POST "$addr/emp/rooms/professional" -H'Content-Type: application/json' -
   ]
 }'
 </pre>
+
+## Searching Sample Meeting Spaces
+
+To find all rooms:
+
+<code>curl -X GET "$addr/emp/rooms/_search?q=*&pretty"</code>
+
+To find a room by an attribute (or theme):
+
+<code>curl -X GET "$addr/emp/rooms/_search?q=meeting_place.theme:casual&pretty"</code>
