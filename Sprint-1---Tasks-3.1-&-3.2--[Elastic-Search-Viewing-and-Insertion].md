@@ -37,11 +37,12 @@ curl -X GET "$addr/food/_search?q=*&pretty"
 Also checked in as: harard_square_starbucks.json
 
 <pre>
-{
+curl -X POST "$addr/places/casual" -H'Content-Type: application/json' -d 
+'{
   "meeting_place": {
     "email": "starbucks_autogen_1234@empharv.com",
     "name": "Starbucks coffee at Harvard",
-    "theme": "casual",
+    "theme": "casual", 
     "capacity:"unlimited",
     "description": "Starbucks coffee at Harvard square",
     "create_date": "20180304",
@@ -68,15 +69,15 @@ Also checked in as: harard_square_starbucks.json
     "breakfast",
     "snacks"
   ]
-}
+}'
 </pre>
 
 #### Professional Meeting Space
 
-Also checked in as: pfizer_godzilla.json
 
 <pre>
-{
+curl -X POST "$addr/places/professional" -H'Content-Type: application/json' -d 
+'{
   "meeting_place": {
     "email": "gofzilla@pfizer.com",
     "name": "Big conference room",
@@ -107,5 +108,5 @@ Also checked in as: pfizer_godzilla.json
     "speakerphone",
     "whiteboard"
   ]
-}
+}'
 </pre>
