@@ -32,12 +32,13 @@ curl -X GET "$addr/food/_search?q=*&pretty"
 
 ## Sample Meeting Spaces
 
+
 #### Casual Meeting Space
 
 Also checked in as: harard_square_starbucks.json
 
 <pre>
-curl -X POST "$addr/places/casual" -H'Content-Type: application/json' -d '
+curl -X POST "$addr/emp/rooms/casual" -H'Content-Type: application/json' -d '
 {
   "meeting_place": {
     "email":"starbucks_autogen_1234@empharv.com",
@@ -72,37 +73,38 @@ curl -X POST "$addr/places/casual" -H'Content-Type: application/json' -d '
 }'
 </pre>
 
+
 #### Professional Meeting Space
 
 
 <pre>
-curl -X POST "$addr/places/professional" -H'Content-Type: application/json' -d 
-'{
+curl -X POST "$addr/emp/rooms/professional" -H'Content-Type: application/json' -d '
+{
   "meeting_place": {
-    "email": "gofzilla@pfizer.com",
-    "name": "Big conference room",
-    "theme": "professional",
-    "capacity:"25",
-    "description": "The big room at Pfizer main building",
-    "create_date": "20180304",
-    "update_date": "20180304",
+    "email":"godzilla@pfizer.com",
+    "name":"Big conference room",
+    "theme":"professional", 
+    "capacity":"25",
+    "description":"The big room at Pfizer main building",
+    "create_date":"20180304",
+    "update_date":"20180304"
   },
   "location": {
-    "office_space": "true",
-    "office": {
-      "room_name": "godzilla",
-      "floor": "3",
-      "building": "Pfizer Building 1"
+    "office_space":"true",
+    "office":{
+      "room_name":"godzilla",
+      "floor":"3",
+      "building":"Pfizer Building 1"
     },
     "other": {
-      "business_name": "",
-      "street_address": "",
+      "business_name":"",
+      "street_address":"",
       "city": "",
-      "zip_code": "",
-      "state": ""
+      "zip_code":"",
+      "state":""
     }
   },
-  "tags": [
+  "tags":[
     "television",
     "projector",
     "speakerphone",
