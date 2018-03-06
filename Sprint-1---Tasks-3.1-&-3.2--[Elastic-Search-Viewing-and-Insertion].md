@@ -40,30 +40,30 @@ Also checked in as: harard_square_starbucks.json
 curl -X POST "$addr/places/casual" -H'Content-Type: application/json' -d '
 {
   "meeting_place": {
-    "email": "starbucks_autogen_1234@empharv.com",
-    "name": "Starbucks coffee at Harvard",
-    "theme": "casual", 
+    "email":"starbucks_autogen_1234@empharv.com",
+    "name":"Starbucks coffee at Harvard",
+    "theme":"casual", 
     "capacity:"unlimited",
-    "description": "Starbucks coffee at Harvard square",
-    "create_date": "20180304",
-    "update_date": "20180304",
+    "description":"Starbucks coffee at Harvard square",
+    "create_date":"20180304",
+    "update_date":"20180304",
   },
   "location": {
-    "office_space": "false",
-    "office": {
-      "room_name": "",
-      "floor": "",
-      "building": ""
+    "office_space":"false",
+    "office":{
+      "room_name":"",
+      "floor":"",
+      "building":""
     },
     "other": {
-      "business_name": "Petes",
-      "street_address": "2780 Mowry Ave",
+      "business_name":"Petes",
+      "street_address":"2780 Mowry Ave",
       "city": "Fremont",
-      "zip_code": "94538",
-      "state": "CA"
+      "zip_code":"94538",
+      "state":"CA"
     }
   },
-  "tags": [
+  "tags":[
     "wifi",
     "coffee",
     "breakfast",
