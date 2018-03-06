@@ -43,7 +43,7 @@ curl -X POST "$addr/places/casual" -H'Content-Type: application/json' -d '
     "email":"starbucks_autogen_1234@empharv.com",
     "name":"Starbucks coffee at Harvard",
     "theme":"casual", 
-    "capacity:"unlimited",
+    "capacity":"unlimited",
     "description":"Starbucks coffee at Harvard square",
     "create_date":"20180304",
     "update_date":"20180304",
