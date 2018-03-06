@@ -37,8 +37,8 @@ curl -X GET "$addr/food/_search?q=*&pretty"
 Also checked in as: harard_square_starbucks.json
 
 <pre>
-curl -X POST "$addr/places/casual" -H'Content-Type: application/json' -d 
-'{
+curl -X POST "$addr/places/casual" -H'Content-Type: application/json' -d '
+{
   "meeting_place": {
     "email": "starbucks_autogen_1234@empharv.com",
     "name": "Starbucks coffee at Harvard",
