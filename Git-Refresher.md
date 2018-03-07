@@ -31,7 +31,7 @@ $ git branch
 
 - added a file <<emp_insert.html>> to the current directory 
 <pre>
-$ cp ../amazon/emp_insert.html .'
+$ cp ../amazon/emp_insert.html .
 </pre>
 
 - added file to staging
