@@ -139,3 +139,81 @@ Adding an _all index
 <pre>
 curl -X PUT "$addr/emp?" -H'Content-Type: application/json' -d '{"mapping":{"rooms":{"_all":{"enabled":true}}}}'
 </pre>
+
+
+<pre>
+
+
+
+Setting up a suggestions index
+
+https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/
+
+
+curl -XPUT "$addr/sugg1?pretty" -H 'Content-Type: application/json' -d'
+{
+    "mappings": {
+        "doc" : {
+            "properties" : {
+                "suggest" : {
+                    "type" : "completion"
+                },
+                "title" : {
+                    "type": "keyword"
+                }
+            }
+        }
+    }
+}
+'
+
+
+
+
+curl -XPUT "$addr/sugg1/doc/1?refresh&pretty" -H 'Content-Type: application/json' -d'
+{
+    "suggest" : {
+        "input": [ "Nevermind", "Nirvana" ],
+        "weight" : 34
+    }
+}
+'
+
+
+curl -XPUT "$addr/sugg1/doc/2?refresh&pretty" -H 'Content-Type: application/json' -d'
+{
+    "suggest" : [
+        {
+            "input": "Nevermind",
+            "weight" : 10
+        },
+        {
+            "input": "Nirvana",
+            "weight" : 3
+        }
+    ]
+}
+'
+
+
+curl -XPUT "$addr/sugg1/doc/3?refresh&pretty" -H 'Content-Type: application/json' -d'
+{
+  "suggest" : [ "Neverland", "Nonetheless" ]
+}
+'
+
+
+
+curl -XPOST "$addr/sugg1/_search?pretty&pretty" -H 'Content-Type: application/json' -d'
+{
+    "suggest": {
+        "song-suggest" : {
+            "prefix" : "nir", 
+            "completion" : { 
+                "field" : "suggest"
+            }
+        }
+    }
+}
+'
+</pre>
