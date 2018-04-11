@@ -217,3 +217,47 @@ curl -XPOST "$addr/sugg1/_search?pretty&pretty" -H 'Content-Type: application/js
 }
 '
 </pre>
+
+
+Add visual tags:
+
+- set alias so that you don't have to type in again and again:<br>
+addr=https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/
+
+curl -X DELETE "$addr/emptags"
+curl -X PUT "$addr/emptags"
+
+curl -X POST "$addr/emptags/vtags/starbucks" -H'Content-Type: application/json'  -d '
+{
+	"name": "Starbucks",
+	"themes": [
+		"casual",
+		"zen"
+	],
+	"tags": [
+		"coffee",
+		"mocha",
+		"https://www.starbucks.com"
+	],
+	"data": "https://s3.amazonaws.com/empstorage/bfd4e3fa-0055-4588-a700-f8a6658f5e2e"
+}'
+
+
+curl -X POST "$addr/emptags/vtags/chipotle" -H'Content-Type: application/json'  -d '
+	"name": "Chipotle",
+	"themes": [
+		"casual",
+		"zen"
+	],
+	"tags": [
+		"burrito",
+		"salad",
+		"https://www.chipotle.com"
+	],
+	"data": "https://s3.amazonaws.com/empstorage/bfd4e3fa-0055-4588-a700-f8a6658f5e2e"
+}'
+
+curl -X GET "$addr/emptags/_search"?pretty
+
+curl -X GET "$addr/emptags/vtags/_search"?pretty
+
