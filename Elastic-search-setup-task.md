@@ -261,3 +261,16 @@ curl -X GET "$addr/emptags/_search"?pretty
 
 curl -X GET "$addr/emptags/vtags/_search"?pretty
 
+
+curl -X GET https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/emp/rooms/_search?pretty  -H 'Content-Type: application/json' -d'
+{
+  "size": 0,
+  "aggs": {
+    "attributes": {
+      "terms": {
+        "field": "space.attributes.keyword",
+        "size": 50000
+      }
+    }
+  }
+}'
