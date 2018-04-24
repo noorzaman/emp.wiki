@@ -1,6 +1,6 @@
 ### Commonly used terms for meeting spaces
 
-This is a list of commonly used terms for meeting rooms or meeting spaces. This list will be part of the initial setup and inserted into Elasticsearch. Currently we do not have a way to distinguish between user and admin roles otherwise this would be an admin option.
+Type Ahead component is used to assist the user for adding attributes to the meeting space. The attributes will be built in time as users type in more attributes. However, to start with, we will add a list of common terms used for meeting spaces. This list will be part of the initial setup and inserted into Elasticsearch. 
 
 <pre>
 curl -X POST "https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/tags/fixed/tags_list" -H 'Content-Type: application/json' -d '
