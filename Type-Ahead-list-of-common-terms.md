@@ -39,8 +39,8 @@ curl -X POST "https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazona
 "Bar",
 "Indoor",
 "Outdoor",
-"Flip-chart",
-"Wifi"
+"Flip Chart",
+"WiFi"
 ],
 "capacity": 0,
 "themes": "FixedTags",
