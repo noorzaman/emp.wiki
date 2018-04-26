@@ -3,7 +3,8 @@
 Type Ahead component is used to assist the user for adding attributes to the meeting space. The attributes will be built in time as users type in more attributes. However, to start with, we will add a list of common terms used for meeting spaces. This list will be part of the initial setup and inserted into Elasticsearch. 
 
 <pre>
-curl -X POST "https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com/tags/fixed/tags_list" -H 'Content-Type: application/json' -d '
+addr=https://search-emp-cixk22lczi5yrt4zd2dhswnltm.us-east-1.es.amazonaws.com
+curl -X POST "$addr/tags/fixed/tags_list" -H 'Content-Type: application/json' -d '
 {
 "space": {
 "added_ts": "20180304",
